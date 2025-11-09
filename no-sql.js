@@ -1,3 +1,4 @@
+//https://chatgpt.com/c/690ed875-203c-8320-b909-c39ed977195f
 //Q1
 db.daily_intake.aggregate([
     //Convert string to double
